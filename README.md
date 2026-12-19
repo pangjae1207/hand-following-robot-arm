@@ -11,3 +11,7 @@
 | [docs/02_배선.md](docs/02_배선.md) | 연결표, 주의사항, USB 없이 돌리기 |
 | [docs/03_진행계획.md](docs/03_진행계획.md) | 0~9주 차 할 일과 완료 기준 |
 | [docs/04_설계.md](docs/04_설계.md) | 언어 분담, 메시지 형식, C# 구조, DB, 저장소 구조 |
+
+## 피드백
+
+보고 의견이 있으면 [피드백 남기기](https://github.com/pangjae1207/hand-following-robot-arm/issues/new?template=feedback.yml)로 편하게 남겨 주세요. 좋았던 점, 아쉬운 점, 질문 모두 환영합니다.

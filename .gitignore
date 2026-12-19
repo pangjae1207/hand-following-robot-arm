@@ -1,0 +1,12 @@
+# 개인 메모 (지원 전략, 면접 답변 포함)
+전체정리.md
+.claude/
+
+# 빌드 결과물
+bin/
+obj/
+.vs/
+.pio/
+__pycache__/
+*.db
+.env
